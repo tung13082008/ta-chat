@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>734043842122-fj9vs17etctrm8tjdj0i5j2n6tai9jks.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.734043842122-fj9vs17etctrm8tjdj0i5j2n6tai9jks</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>734043842122-2l1h1h7mnb8k0sb49d0oksc2htfl42sn.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDDny2HGA_rqveeNowlVHz09RpdO0UgZU0</string>
+	<key>GCM_SENDER_ID</key>
+	<string>734043842122</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.tung.message</string>
+	<key>PROJECT_ID</key>
+	<string>mess-d1ab2</string>
+	<key>STORAGE_BUCKET</key>
+	<string>mess-d1ab2.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:734043842122:ios:1e1fe02ee2ae82049da8b3</string>
+</dict>
+</plist>

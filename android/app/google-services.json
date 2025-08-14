@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "734043842122",
+    "project_id": "mess-d1ab2",
+    "storage_bucket": "mess-d1ab2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734043842122:android:3577c1b7a7460c219da8b3",
+        "android_client_info": {
+          "package_name": "com.example.message"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "734043842122-dagp82hvvl7cuhceu0bhn30j2nid4sek.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.message",
+            "certificate_hash": "416147137a8e4a5437733bfea24a95f5aea20c95"
+          }
+        },
+        {
+          "client_id": "734043842122-ttfjttj3p0t5063bm77o0vmjvdau0fkd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtZM9jyny6KolIjxZY0UIbYoUSecsn6hU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "734043842122-ttfjttj3p0t5063bm77o0vmjvdau0fkd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "734043842122-aqm5rsi26utnvanhb593i31b5jitj3sc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fluttermessage"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
